@@ -1,0 +1,43 @@
+# =========================
+# Swift Package Manager
+# =========================
+.build/
+Packages/
+Package.resolved
+
+# =========================
+# Xcode
+# =========================
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+*.swiftpm/xcode/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# SwiftPM internal config
+# =========================
+.swiftpm/
+.swiftpm/configuration/
+
+# =========================
+# Network / credentials
+# =========================
+.netrc
+
+# =========================
+# Logs / runtime artifacts (optional but good)
+# =========================
+*.log
+
+# =========================
+# Raft / local runtime data (VERY IMPORTANT for your project)
+# =========================
+RaftNode_*/
+*.json
+Logs/

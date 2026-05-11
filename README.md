@@ -1,6 +1,4 @@
 ---
-
-```md id="final_readme"
 # 🧠 Raft Consensus Algorithm-Based Distributed File Storage Engine in Swift
 
 ⚡ Raft Consensus • Distributed File Storage Systems • Swift Concurrency
